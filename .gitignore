@@ -1,0 +1,8 @@
+.env
+token_cache.json
+token_cache.json.bak.*
+__pycache__/
+*.pyc
+.venv/
+.pio/
+firmware/esp32_spotify_controller/src/config.h
